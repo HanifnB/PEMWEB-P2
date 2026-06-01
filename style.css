@@ -113,3 +113,33 @@ td {
     padding-left: 20px;
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
 }
+.project-main{    
+   max-width: 800px;
+   margin: 40px;
+   padding: 20px;
+}
+
+.project-main h2{
+    margin-bottom: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.project-saya{
+    border: 1px solid gray;
+    border-left: 6px solid #0f172a;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.project-saya h3{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.project-saya p{
+    margin-bottom: 15px;
+    line-height: 1.6
+    ;
+}
